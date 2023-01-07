@@ -48,7 +48,7 @@ L’ordine va a buon fine, viene mostrato il totale della scelta al cliente
 ***
 
  
-# -USE CASE R2: AZIONI CUCINA
+# USE CASE R2: AZIONI CUCINA
  
 ## Attore primario: 
 Personale ristorante
