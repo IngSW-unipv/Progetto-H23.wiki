@@ -19,5 +19,6 @@ _l’utente si identifica sull’interfaccia come cliente o dipendente del risto
 * L'interfaccia grafica vuole essere facilmente fruibile da clienti e dipendenti.
 * I tempi di risposta del sistema sono pressoché immediati.
 ### Requisiti organizzativi
-* Il progetto verrà realizzato usando Java, sulla piattaforma Eclipse, e MySQL per la gestione del database.
+* Il progetto verrà realizzato usando Java, sulla piattaforma Eclipse, MySQL per la gestione del database e Discord per la coordinazione tra gli autori.
+
 
