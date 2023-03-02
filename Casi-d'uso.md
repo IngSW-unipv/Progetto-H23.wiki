@@ -6,11 +6,10 @@
 Cliente
  
 ## Stakeholder e interessati:
-* Cliente: si prenota, sceglie il tipo di menù e decide cosa ordinare.
-* Personale: riceve l’ordine del cliente
+* Cliente: si identifica, sceglie il tipo di menù e decide cosa ordinare.
  
 ## Precondizioni: 
-Cliente e personale dispongono dell’applicazione aggiornata. Il personale si identifica all’accesso
+Il Cliente deve essersi prenotato.
  
 ##  Successo garantito: 
 L’ordine va a buon fine, viene mostrato il totale della scelta al cliente
@@ -19,9 +18,8 @@ L’ordine va a buon fine, viene mostrato il totale della scelta al cliente
 1. Il cliente entra nel ristorante, si siede al tavolo, clicca sul tasto “Cliente” e inserisce nell’applicazione il nome con cui ha prenotato.
 2. Al cliente vengono mostrati i menù tra cui può scegliere (all you can eat oppure a la carte) e fa la sua scelta.
 3. Il cliente aggiunge i piatti che vuole ordinare dal menù scelto, selezionando le varie quantità delle pietanze e viene mostrato il totale ad ogni piatto aggiunto e invia l'ordine alla cucina.
-4. Il cliente vede sul tablet che l’ordine è in fase di elaborazione, attende quindi che la cucina completi l’ordine.
-5. Il cliente può ripetere lo step 3 quanto vuole.
-6. Il cliente chiede il conto e la prenotazione si cancella subito.
+4. Il cliente può ripetere lo step 3 quanto vuole.
+5. Il cliente chiede il conto e la prenotazione si cancella subito.
  
 ## Alternative Flows:
 * ### Il cliente può non aver effettuato la prenotazione
@@ -52,20 +50,21 @@ L’ordine va a buon fine, viene mostrato il totale della scelta al cliente
 Dipendente ristorante
  
  ## Stakeholder e interessati:
-* Dipendente: serve il cliente che modifichi le quantità dei piatti
-* Cliente: invia l’ordine
+* Dipendente: Modifica quantità piatti, vede ordini e prenotazioni, aggiunge prenotazioni
  
 ## Precondizioni: 
-il dipendente deve fare il login tramite la password del ristorante
+Il dipendente deve fare il login tramite la password del ristorante
  
 ## Successo garantito: 
-il dipendente incrementa le quantità, aggiunge le prenotazioni e serve i clienti
+Il dipendente incrementa le quantità, aggiunge le prenotazioni e serve i clienti
  
 ## Basic Flow:
-1. il dipendente può prenotare il cliente inserendo nome e numero di posti da riservare, quest'ultimo deve essere minore del numero di posti liberi.
-2. il dipendente prepara le pietanze in base all’ordine di arrivo e una volta che il piatto è pronto notifica al cliente che sta arrivando.
-3. il dipendente può aumentare le quantità degli alimenti.
-4. Ripete i punti 1, 2 e 3 quanto vuole.		
+1. Il dipendente può prenotare il cliente inserendo nome e numero di posti da riservare, quest'ultimo deve essere minore del numero di posti liberi.
+2. Il dipendente prepara le pietanze in base all’ordine di arrivo.
+3. Il dipendente può aumentare le quantità degli alimenti.
+4  Il dipendente può vedere le prenotazioni.
+5. Il dipendente vede sempre il numero di posti liberi e di clienti prenotati.
+6. Ripete i punti 1, 2, 3 e 4 quanto vuole.		
  
 ## Alternative flows:
 * ### il dipendente sbaglia il login:
